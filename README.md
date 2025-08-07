@@ -1,36 +1,55 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ReservaPro – Landing Page for SaaS Validation 🚀
 
-## Getting Started
+**ReservaPro** is a modern and responsive landing page created to validate the MVP of a SaaS platform that helps clinics, spas, barbershops, and service-based professionals manage their bookings, automate reminders, and receive payments online.
 
-First, run the development server:
+This landing page is designed to showcase the product vision, capture early interest, and schedule demos with potential clients.
+
+---
+
+## 📌 Key Sections
+
+- ✅ Hero section with strong CTA
+- ✅ Benefits
+- ✅ Demo
+- ✅ Testimonials
+- ✅ Contact form to request a demo
+
+---
+
+## 💻 Tech Stack
+
+- **Framework**: [Next.js](https://nextjs.org/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **Animations**: [Framer Motion](https://www.framer.com/motion/)
+- **Form Handling**: [Formspree](https://formspree.io/) 
+
+---
+
+## 🧪 Getting Started
 
 ```bash
+# Clone the repo
+git clone https://github.com/minombresgabriel/reservapro-landing.git
+cd reservapro-landing
+
+# Install dependencies
+npm install
+
+# Run locally
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+🌐 Live Demo
+🔗 https://reservapro.vercel.app
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+🧭 Project Goal
+This landing page is the first step in validating the business idea before fully launching the SaaS product.
+It is meant to attract early adopters and collect feedback from real users in the target niche.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+📬 Contact
+Built with ❤️ by Gabriel Ramírez
 
-To learn more about Next.js, take a look at the following resources:
+🌐 [Portfolio](https://portafolio-gabriel-avq9.vercel.app/)
+💼 [LinkedIn](https://www.linkedin.com/in/gabriel-ramirez-soto/)
+✉️ minombresgabriel@gmail.com
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
